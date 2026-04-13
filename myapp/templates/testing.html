@@ -1,0 +1,52 @@
+{% comment %} <!DOCTYPE html>
+<html>
+<head>
+  <title>Results Declared!!!!!!!!!!!!</title>
+</head>
+<body>
+  <h1>Hello, {{ name }}</h1>
+  <p>WELCOME TO THE FORTUNE OF WORLD</p>
+  <button>All the very best for your result</button>
+  <h2>HERE WE GO!!</h2>
+  {% if marks >= 80 %}
+      <h1> CONGRATS, YOU HAVE GOT DISTINCTION </h1>
+  {% elif marks >= 40 %}
+      <h1> KEEP IT UP, YOU ARE PROMOTED </h1>
+  {% else %}
+      <h1> BETTER LUCK NEXT TIME </h1>
+  {% endif %}            
+{% comment %} django syantx seems trit since expectes spaces arounf the tocken and spaces {% endcomment %}
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result Page</title>
+</head>
+<body>
+  <h1>Hello, {{ name }}</h1>
+  <p>WELCOME TO THE FORTUNE OF WORLD</p>
+  <button>All the very best for your result</button>
+  <h2>HERE WE GO!!</h2>
+
+  {% if marks >= 80 %}
+      <h1 style="color:green;">CONGRATS, YOU HAVE GOT DISTINCTION 🎉</h1>
+  {% elif marks >= 40 %}
+      <h1 style="color:blue;">KEEP IT UP, YOU ARE PROMOTED 👍</h1>
+  {% else %}
+      <h1 style="color:red;">BETTER LUCK NEXT TIME 💡</h1>
+  {% endif %}
+
+
+  <h1> STUDENTS SECURED DISTINCTION 🎉🎉🎉 </h1>
+  <p1> congrats to all the students secured distinction, hardwork pays off always!!!! </p1>
+  <ul>
+  {% for student in students %}
+      <li> {{ student }} </li>
+  {%endfor%}
+  </ul>    
+</body>
+</html>
