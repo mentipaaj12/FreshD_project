@@ -41,7 +41,7 @@ def testing(request, marks):
 def students(request):
     students= Student.objects.all()
     # students = Student.objects.filter(marks__gte=50)
-    #doubleeeee underscoreeeeeeeeeeee yaaaar
+    #doubleeeee underscoreeeeeeeeeeee yaaaar111111111111
     # Student.objects.filter(name='ramu')
     # Student.objects.filter(name__contains='ra')
     # Student.objects.filter(name__contains='ra')
